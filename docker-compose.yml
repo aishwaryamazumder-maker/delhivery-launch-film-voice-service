@@ -1,0 +1,8 @@
+services:
+  voice-service:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      TTS_SERVICE_TOKEN: ${TTS_SERVICE_TOKEN}
+    restart: unless-stopped
